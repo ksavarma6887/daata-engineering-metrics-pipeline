@@ -1,0 +1,12 @@
+default_branch: main
+tech:
+  - { tech: "Apache Airflow", repo: "apache/airflow", package: "apache-airflow" }
+  - { tech: "dbt", repo: "dbt-labs/dbt-core", package: "dbt-core" }
+  - { tech: "Apache Spark", repo: "apache/spark", package: "pyspark" }
+  - { tech: "Pandas", repo: "pandas-dev/pandas", package: "pandas" }
+  - { tech: "SQLAlchemy", repo: "sqlalchemy/sqlalchemy", package: "SQLAlchemy" }
+  - { tech: "Great Expectations", repo: "great-expectations/great_expectations", package: "great-expectations" }
+  - { tech: "Prefect", repo: "PrefectHQ/prefect", package: "prefect" }
+  - { tech: "Apache Kafka", repo: "apache/kafka", package: "kafka-python" }
+  - { tech: "Snowflake Connector", repo: "snowflakedb/snowflake-connector-python", package: "snowflake-connector-python" }
+  - { tech: "DuckDB", repo: "duckdb/duckdb", package: "duckdb" }
